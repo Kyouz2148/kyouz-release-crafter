@@ -1,0 +1,38 @@
+{
+  "name": "kyouz-release-crafter",
+  "version": "1.0.0",
+  "description": "Plugin Git e ferramenta CLI para gerar CHANGELOG.md e resumos de release (time e clientes) a partir do histórico de commits e branches no GitHub ou GitLab.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "kyouz-release-crafter": "./bin/cli.js",
+    "git-release-crafter": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node ./bin/cli.js",
+    "test": "node --test test/*.test.js",
+    "check": "node --check ./bin/cli.js && node --check ./src/index.js && node --check ./src/git.js && node --check ./src/classifier.js && node --check ./src/changelog.js && node --check ./src/summary.js"
+  },
+  "keywords": [
+    "git",
+    "git-plugin",
+    "cli",
+    "changelog",
+    "release-notes",
+    "conventional-commits",
+    "github",
+    "gitlab"
+  ],
+  "author": "Alan Godois (Kyouz)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kyouz2148/kyouz-release-crafter.git"
+  }
+}
